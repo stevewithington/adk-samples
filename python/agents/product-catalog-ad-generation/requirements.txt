@@ -4,7 +4,7 @@ absolufy-imports==0.3.1
     # via google-adk
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.15
+aiohttp==3.14.0
     # via
     #   video-gen (pyproject.toml)
     #   toolbox-core
@@ -27,7 +27,7 @@ attrs==25.3.0
     #   aiohttp
     #   jsonschema
     #   referencing
-authlib==1.6.3
+authlib==1.6.12
     # via google-adk
 cachetools==5.5.2
     # via google-auth
@@ -48,7 +48,7 @@ click==8.2.1
     #   uvicorn
 cloudpickle==3.1.1
     # via google-cloud-aiplatform
-cryptography==45.0.7
+cryptography==46.0.7
     # via authlib
 decorator==5.2.1
     # via moviepy
@@ -62,7 +62,7 @@ frozenlist==1.7.0
     # via
     #   aiohttp
     #   aiosignal
-google-adk==1.13.0
+google-adk==1.28.1
     # via video-gen (pyproject.toml)
 google-api-core==2.25.1
     # via
@@ -103,7 +103,7 @@ google-auth==2.40.3
     #   toolbox-core
 google-auth-httplib2==0.2.0
     # via google-api-python-client
-google-cloud-aiplatform==1.111.0
+google-cloud-aiplatform==1.133.0
     # via
     #   video-gen (pyproject.toml)
     #   google-adk
@@ -205,7 +205,7 @@ httpx==0.28.1
     #   mcp
 httpx-sse==0.4.1
     # via mcp
-idna==3.10
+idna==3.15
     # via
     #   anyio
     #   httpx
@@ -227,15 +227,15 @@ jsonschema==4.25.1
     # via mcp
 jsonschema-specifications==2025.4.1
     # via jsonschema
-langchain==0.3.27
+langchain==1.3.4
     # via video-gen (pyproject.toml)
-langchain-core==0.3.75
+langchain-core==1.3.3
     # via
     #   langchain
     #   langchain-text-splitters
 langchain-text-splitters==0.3.11
     # via langchain
-langsmith==0.4.23
+langsmith==0.8.0
     # via
     #   langchain
     #   langchain-core
@@ -243,7 +243,7 @@ mako==1.3.10
     # via alembic
 markupsafe==3.0.2
     # via mako
-mcp==1.13.1
+mcp==1.23.0
     # via google-adk
 moviepy==2.2.1
     # via video-gen (pyproject.toml)
@@ -316,7 +316,7 @@ proto-plus==1.26.1
     #   google-cloud-speech
     #   google-cloud-texttospeech
     #   google-cloud-trace
-protobuf==6.32.0
+protobuf==6.33.5
     # via
     #   google-api-core
     #   google-cloud-aiplatform
@@ -334,7 +334,7 @@ protobuf==6.32.0
     #   grpc-google-iam-v1
     #   grpcio-status
     #   proto-plus
-pyasn1==0.6.1
+pyasn1==0.6.3
     # via
     #   pyasn1-modules
     #   rsa
@@ -362,19 +362,19 @@ pygments==2.19.2
     # via pytest
 pyparsing==3.2.3
     # via httplib2
-pytest==8.4.2
+pytest==9.0.3
     # via video-gen (pyproject.toml)
 python-dateutil==2.9.0.post0
     # via
     #   google-adk
     #   google-cloud-bigquery
     #   pandas
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via
     #   google-adk
     #   moviepy
     #   pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.27
     # via mcp
 pytz==2025.2
     # via pandas
@@ -387,7 +387,7 @@ referencing==0.36.2
     # via
     #   jsonschema
     #   jsonschema-specifications
-requests==2.32.5
+requests==2.33.0
     # via
     #   google-adk
     #   google-api-core
@@ -423,11 +423,11 @@ sqlalchemy==2.0.43
     #   sqlalchemy-spanner
 sqlalchemy-spanner==1.16.0
     # via google-adk
-sqlparse==0.5.3
+sqlparse==0.5.4
     # via google-cloud-spanner
 sse-starlette==3.0.2
     # via mcp
-starlette==0.47.3
+starlette==0.49.1
     # via
     #   fastapi
     #   google-adk
@@ -467,7 +467,7 @@ tzlocal==5.3.1
     # via google-adk
 uritemplate==4.2.0
     # via google-api-python-client
-urllib3==2.5.0
+urllib3==2.7.0
     # via requests
 uvicorn==0.35.0
     # via
