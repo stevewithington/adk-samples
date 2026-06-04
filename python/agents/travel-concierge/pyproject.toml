@@ -14,16 +14,16 @@ readme = "README.md"
 dependencies = [
     "google-cloud-aiplatform[adk,agent-engines]>=1.93.0",
     "pydantic>=2.10.6",
-    "python-dotenv>=1.0.1",
+    "python-dotenv>=1.2.2",
     "google-genai>=1.16.1",
-    "google-adk>=1.0.0",
+    "google-adk>=1.28.1",
 ]
 
 requires-python = ">=3.10,<3.13"
 
 [dependency-groups]
 dev = [
-    "pytest>=8.3.5",
+    "pytest>=9.0.3",
     "google-adk[eval]>=1.16.0",
     "pytest-asyncio>=0.26.0",
     "agent-starter-pack>=0.14.1",
